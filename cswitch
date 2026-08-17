@@ -1,0 +1,11 @@
+# BULL BOT GAINS - CLIENT STATUS LIST
+# ------------------------------------------------------------
+# HOW THIS WORKS: Each client's bot reads this file once daily and looks for its own
+# CLIENT ID line below. If it reads "OFF" it stops trading (for non-payment or breach);
+# anything else (or if the client isn't listed) means ON and it keeps running. To shut a
+# client off, change their line to OFF and commit. To reactivate, change it back to ON.
+# Add a new line for each client when they sign up. Lines starting with # are ignored.
+# ------------------------------------------------------------
+ 
+client001: ON
+client002: OFF
