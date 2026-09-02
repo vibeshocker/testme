@@ -7,5 +7,5 @@
 # Add a new line for each client when they sign up. Lines starting with # are ignored.
 # ------------------------------------------------------------
  
-client001: OFF
+client001: ON
 client002: OFF
