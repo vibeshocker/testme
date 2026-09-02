@@ -1,4 +1,4 @@
-# BULL BOT GAINS - CLIENT STATUS LIST
+# BULL GAINS - CLIENT STATUS LIST
 # ------------------------------------------------------------
 # HOW THIS WORKS: Each client's bot reads this file once daily and looks for its own
 # CLIENT ID line below. If it reads "OFF" it stops trading (for non-payment or breach);
